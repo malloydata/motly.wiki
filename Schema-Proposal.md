@@ -1,4 +1,4 @@
-# MOTLY Schema Language Specification — Iteration 1
+# MOTLY Schema Language Specification — Alpha
 
 ## Overview
 
