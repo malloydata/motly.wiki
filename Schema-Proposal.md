@@ -6,6 +6,11 @@ The MOTLY schema language is a DSL written in MOTLY for describing the expected 
 
 A schema file is itself a valid MOTLY document. The meta-schema (the schema that validates schema files) is written in the schema language, serving as the self-description litmus test.
 
+There are a couple of examples:
+
+* The schema for Malloy render tags
+* The meta-schema for MOTLY schema definitions
+
 ## Design Principles
 
 1. **Everything is a type reference.** There is no "sugar" or shorthand expansion. Inside `REQUIRED` and `OPTIONAL`, `property_name = type_name` is a type reference. Pre-loaded types (`string`, `number`, `flag`, etc.) are identical in status to user-defined types.
